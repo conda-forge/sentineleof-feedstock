@@ -13,7 +13,7 @@ source:
   sha256: ead542f4c0787dde5919f6ff48ea7e6b8412f89dae52251689f5f6fca3e3fac3
 
 build:
-  number: 2
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
@@ -33,12 +33,12 @@ requirements:
 
 tests:
   - python:
-      imports:
-        - eof
-      pip_check: false
       python_version:
         - ${{ python_min }}.*
         - "*"
+      imports:
+        - eof
+      pip_check: true
   - requirements:
       run:
         - python ${{ python_min }}.*
