@@ -14,7 +14,6 @@ Development: https://github.com/scottstanie/sentineleof
 Tool to download Sentinel 1 precise/restituted orbit files (.EOF files)
 for processing SLCs
 
-
 Current build status
 ====================
 
